@@ -1,0 +1,7 @@
+Flask
+Flask-Cors
+PyMySQL
+python-dotenv
+gunicorn
+Werkzeug
+google-genai

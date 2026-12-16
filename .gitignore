@@ -1,0 +1,35 @@
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+crash.log
+crash.*.log
+
+# SSH keys and certificates
+*.pem
+*.key
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.bak-*
+
+# Downloaded Python wheels
+backend/wheels/
