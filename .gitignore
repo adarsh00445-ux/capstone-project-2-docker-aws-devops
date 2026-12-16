@@ -33,3 +33,4 @@ Thumbs.db
 
 # Downloaded Python wheels
 backend/wheels/
+archive/
