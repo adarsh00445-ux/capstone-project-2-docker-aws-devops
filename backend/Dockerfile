@@ -1,4 +1,4 @@
-﻿# Stage 1: Build dependencies
+﻿
 FROM python:3.12-slim-bookworm AS builder
 
 ENV PIP_NO_CACHE_DIR=1
@@ -9,11 +9,11 @@ WORKDIR /build
 COPY requirements.txt .
 COPY wheels/ /wheels/
 
-# Install dependencies completely offline
+
 RUN pip install --no-index --find-links=/wheels --prefix=/install -r requirements.txt
 
 
-# Stage 2: Runtime
+
 FROM python:3.12-slim-bookworm AS runtime
 
 ENV PYTHONUNBUFFERED=1
